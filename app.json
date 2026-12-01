@@ -1,0 +1,81 @@
+{
+  "expo": {
+    "name": "Savou",
+    "slug": "savou",
+    "version": "0.1.0",
+    "scheme": "savou",
+    "ios": {
+      "bundleIdentifier": "app.savou.mobile",
+      "buildNumber": "2",
+      "userInterfaceStyle": "dark"
+    },
+    "android": {
+      "package": "app.savou.mobile"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Savou to photograph product labels.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Savou to select photos of product labels.",
+          "cameraPermission": "Allow Savou to photograph product labels.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-localization",
+        {
+          "supportedLocales": {
+            "ios": [
+              "en",
+              "fr",
+              "mfe"
+            ]
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#101110",
+          "image": "./assets/launch.png",
+          "imageWidth": 40
+        }
+      ]
+    ],
+    "locales": {
+      "en": {
+        "ios": {
+          "NSCameraUsageDescription": "Allow Savou to photograph product labels.",
+          "NSPhotoLibraryUsageDescription": "Allow Savou to select photos of product labels."
+        }
+      },
+      "fr": {
+        "ios": {
+          "NSCameraUsageDescription": "Autorisez Savou à photographier les étiquettes des produits.",
+          "NSPhotoLibraryUsageDescription": "Autorisez Savou à choisir des photos d’étiquettes de produits."
+        }
+      },
+      "mfe": {
+        "ios": {
+          "NSCameraUsageDescription": "Donn Savou akse kamera pou pran foto etiket prodwi.",
+          "NSPhotoLibraryUsageDescription": "Donn Savou akse galri pou swazir foto etiket prodwi."
+        }
+      }
+    },
+    "icon": "./assets/icon.png"
+  }
+}

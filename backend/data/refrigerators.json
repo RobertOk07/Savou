@@ -1,0 +1,357 @@
+[
+  {
+    "category": "refrigerator",
+    "brand": "Haier",
+    "model": "HDPW5620ANPD(UK)",
+    "annual_kwh": 114,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1593285.pdf",
+    "verification": "verified",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 289,
+    "freezer_l": 120
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Liebherr",
+    "model": "ICd 5103_994887451",
+    "annual_kwh": 182,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1773999.pdf",
+    "verification": "verified",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 183,
+    "freezer_l": 81
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Liebherr",
+    "model": "IRd 4521_994886651",
+    "annual_kwh": 122,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1776684.pdf",
+    "verification": "verified",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 202,
+    "freezer_l": 16
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Liebherr",
+    "model": "CBNsfc 572i_994908651",
+    "annual_kwh": 181,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1789408.pdf",
+    "verification": "verified",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 258,
+    "freezer_l": 103
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Liebherr",
+    "model": "SRsfd 5230_091695751",
+    "annual_kwh": 98,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1874556.pdf",
+    "verification": "verified",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 399
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Hisense",
+    "model": "RB3K330SAIC",
+    "annual_kwh": 165,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2084860.pdf",
+    "verification": "verified",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 215,
+    "freezer_l": 115
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Liebherr",
+    "model": "ICBNbi 5153_997210851",
+    "annual_kwh": 132,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2204279.pdf",
+    "verification": "verified",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 175,
+    "freezer_l": 70
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Haier",
+    "model": "HDPR1618CNPK",
+    "annual_kwh": 172,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2285188.pdf",
+    "verification": "verified",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 235,
+    "freezer_l": 120
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Hisense",
+    "model": "RB3N300NECA",
+    "annual_kwh": 108,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2475052.pdf",
+    "verification": "verified",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 207,
+    "freezer_l": 97
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Haier",
+    "model": "HTW7720ENMB",
+    "annual_kwh": 301,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_650018.pdf",
+    "verification": "verified",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 343,
+    "freezer_l": 140
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Bosch",
+    "model": "KIS77AFE0",
+    "annual_kwh": 201,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances/Label_375902.pdf",
+    "verification": "verified",
+    "standard": "EU 1060/2010",
+    "refrigerator_l": 169,
+    "freezer_l": 61
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Haier",
+    "model": "HTR5619ENMG",
+    "annual_kwh": 265,
+    "source_url": "https://eprel.ec.europa.eu/labels/refrigeratingappliances/Label_384088.pdf",
+    "verification": "verified",
+    "standard": "EU 1060/2010",
+    "refrigerator_l": 233,
+    "freezer_l": 97
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Samsung",
+    "model": "RF59C701EB1",
+    "annual_kwh": 362,
+    "source_url": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-rf59c701eb1-ef-productfiche.pdf",
+    "verification": "verified",
+    "variant": "RF59C701EB1/EF",
+    "rating": "E",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 390,
+    "freezer_l": 259,
+    "manufacturer_url": "https://www.samsung.com/fr/refrigerators/multi-door/rf7000cc-french-door-autofill-water-pitcher-649l-black-rf59c701eb1-ef/",
+    "retailer_reference": "https://361.mu/public/pdf-publisher/6afae3beed4a8-updated%20brochure%20nov%202026.pdf",
+    "offers": [
+      {
+        "retailer": "361",
+        "observed_price_mur": 69990,
+        "observed_on": "2026-11-29",
+        "source_url": "https://361.mu/public/pdf-publisher/6afae3beed4a8-updated%20brochure%20nov%202026.pdf"
+      }
+    ],
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/fr/rf59c701eb1-ef/gallery/fr-french-door-autofill-water-pitcher-rf59c701eb1-ef-551839941?$624_468_PNG$"
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Samsung",
+    "model": "RF65DG9H0EB1",
+    "annual_kwh": 365,
+    "source_url": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-rf65dg9h0eb1eu-productfiche.pdf",
+    "verification": "verified",
+    "variant": "RF65DG9H0EB1/EU",
+    "rating": "E",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 386,
+    "freezer_l": 250,
+    "manufacturer_url": "https://www.samsung.com/uk/business/refrigerators/multi-door/rf9000d-rf9000dc-t-style-french-door-21-5inch-family-hub-636l-black-rf65dg9h0eb1eu/",
+    "retailer_reference": "https://361.mu/home-appliances/13961-samsung-refrigerator-french-door-636l-bespoke-ai-vision-inside.html",
+    "offers": [
+      {
+        "retailer": "361",
+        "observed_price_mur": 129990,
+        "observed_on": "2026-11-29",
+        "source_url": "https://361.mu/home-appliances/13961-samsung-refrigerator-french-door-636l-bespoke-ai-vision-inside.html"
+      }
+    ]
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Samsung",
+    "model": "RF65DB970E22",
+    "annual_kwh": 367,
+    "source_url": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-rf65db970e22ef-energylabel.pdf",
+    "verification": "verified",
+    "variant": "RF65DB970E22EF",
+    "rating": "E",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 395,
+    "freezer_l": 250,
+    "manufacturer_url": "https://www.samsung.com/de/business/refrigerators/french-door/rf9000d-rf9000dc-t-style-french-door-see-thru-door-645l-clean-black-rf65db970e22ef/",
+    "retailer_reference": "https://361.mu/public/pdf-publisher/6afae3beed4a8-updated%20brochure%20nov%202026.pdf",
+    "offers": [
+      {
+        "retailer": "361",
+        "observed_price_mur": 119990,
+        "observed_on": "2026-11-29",
+        "source_url": "https://361.mu/public/pdf-publisher/6afae3beed4a8-updated%20brochure%20nov%202026.pdf"
+      }
+    ]
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Samsung",
+    "model": "RF48A401EB4",
+    "annual_kwh": 298,
+    "source_url": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-rf48a401eb4-ef-productfiche.pdf",
+    "verification": "verified",
+    "variant": "RF48A401EB4/EF",
+    "rating": "E",
+    "standard": "EU 2019/2016",
+    "refrigerator_l": 329,
+    "freezer_l": 159,
+    "manufacturer_url": "https://www.samsung.com/fr/business/refrigerators/french-door/rf4000tm-488l-black-rf48a401eb4-ef/",
+    "retailer_reference": "https://www.galaxy.mu/media/magebees/flipbook/XMAS25.pdf",
+    "offers": []
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Trust",
+    "model": "TF-210A",
+    "annual_kwh": 208,
+    "source_url": "https://eemo.govmu.org/Pages/Labelling%20of%20appliances/h_appliances0920.pdf",
+    "verification": "verified",
+    "rating": "A+",
+    "historical_mauritius_registration": true
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Trust",
+    "model": "TF725",
+    "annual_kwh": 763,
+    "source_url": "https://eemo.govmu.org/Pages/Labelling%20of%20appliances/h_appliances0920.pdf",
+    "verification": "verified",
+    "rating": "A+",
+    "historical_mauritius_registration": true
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Trust",
+    "model": "TRF-160SDC",
+    "annual_kwh": 190,
+    "source_url": "https://eemo.govmu.org/Pages/Labelling%20of%20appliances/h_appliances0920.pdf",
+    "verification": "verified",
+    "rating": "A+",
+    "historical_mauritius_registration": true
+  },
+  {
+    "category": "refrigerator",
+    "brand": "Samsung",
+    "model": "RS53K4400SA",
+    "annual_kwh": 420,
+    "source_url": "https://eemo.govmu.org/Pages/Labelling%20of%20appliances/h_appliances0920.pdf",
+    "verification": "verified",
+    "rating": "A+",
+    "historical_mauritius_registration": true
+  },
+  {
+    "brand": "Samsung",
+    "model": "RB30J3700SA",
+    "variant": "RB30J3700SA/MU",
+    "category": "refrigerator",
+    "annual_kwh": 249,
+    "source_url": "https://www.samsung.com/africa_en/refrigerators/bottom-mount-freezer/rb-f310g-bmf-with-digital-inverter-technology-303l-metal-graphite-rb30j3700sa-mu/",
+    "refrigerator_l": 205,
+    "freezer_l": 98,
+    "verification": "verified",
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rb30j3700sa-mu/gallery/africa-en-rb-f310g-bmf-with-digital-inverter-technology-602126-rb30j3700sa-mu-554634328",
+    "image_source_url": "https://www.samsung.com/africa_en/refrigerators/bottom-mount-freezer/rb-f310g-bmf-with-digital-inverter-technology-303l-metal-graphite-rb30j3700sa-mu/",
+    "reference_images": [
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rb30j3700sa-mu/gallery/africa-en-rb-f310g-bmf-with-digital-inverter-technology-602126-rb30j3700sa-mu-554634328",
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rb30j3700sa-mu/gallery/africa-en-rb-f310g-bmf-with-digital-inverter-technology-602126-rb30j3700sa-mu-554634352"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "model": "RB33J3700SA",
+    "variant": "RB33J3700SA/MU",
+    "category": "refrigerator",
+    "annual_kwh": 253,
+    "source_url": "https://www.samsung.com/africa_fr/refrigerators/bottom-mount-freezer/rb-f310g-bmf-with-digital-inverter-technology-321l-silver-rb33j3700sa-mu/",
+    "verification": "verified",
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/africa_fr/rb33j3700sa-mu/gallery/africa-fr-bottom-mount-freezer-rb33j3700sa-rb33j3700sa-mu-554965355",
+    "image_source_url": "https://www.samsung.com/africa_fr/refrigerators/bottom-mount-freezer/rb-f310g-bmf-with-digital-inverter-technology-321l-silver-rb33j3700sa-mu/",
+    "reference_images": [
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_fr/rb33j3700sa-mu/gallery/africa-fr-bottom-mount-freezer-rb33j3700sa-rb33j3700sa-mu-554965355",
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_fr/rb33j3700sa-mu/gallery/africa-fr-bottom-mount-freezer-rb33j3700sa-rb33j3700sa-mu-554965357"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "model": "RB34T632ESA",
+    "variant": "RB34T632ESA/EF",
+    "category": "refrigerator",
+    "annual_kwh": 254,
+    "source_url": "https://www.samsung.com/africa_fr/refrigerators/bottom-mount-freezer/rb7300t-spacemax-technology-341l-silver-rb34t632esa-ef/",
+    "verification": "verified",
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/africa_fr/rb34t632esa-ef/gallery/africa-fr-rb7300t-442608-rb34t632esa-ef-534447279",
+    "image_source_url": "https://www.samsung.com/africa_fr/refrigerators/bottom-mount-freezer/rb7300t-spacemax-technology-341l-silver-rb34t632esa-ef/",
+    "reference_images": [
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_fr/rb34t632esa-ef/gallery/africa-fr-rb7300t-442608-rb34t632esa-ef-534447279",
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_fr/rb34t632esa-ef/gallery/africa-fr-rb7300t-442608-rb34t632esa-ef-534447258"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "model": "RS57DG4000B4",
+    "variant": "RS57DG4000B4GH",
+    "category": "refrigerator",
+    "annual_kwh": 480,
+    "source_url": "https://www.samsung.com/africa_en/refrigerators/side-by-side/rs4000dc-large-capacity-575l-matt-black-rs57dg4000b4gh/",
+    "refrigerator_l": 375,
+    "freezer_l": 208,
+    "verification": "verified",
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rs57dg4000b4gh/gallery/africa-en-rs4000dc-side-by-side-with-large-capacity-rs57dg4000b4gh-544449726",
+    "image_source_url": "https://www.samsung.com/africa_en/refrigerators/side-by-side/rs4000dc-large-capacity-575l-matt-black-rs57dg4000b4gh/",
+    "reference_images": [
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rs57dg4000b4gh/gallery/africa-en-rs4000dc-side-by-side-with-large-capacity-rs57dg4000b4gh-544449726",
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rs57dg4000b4gh/gallery/africa-en-rs4000dc-side-by-side-with-large-capacity-rs57dg4000b4gh-544449711"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "model": "RS70F65Q3T",
+    "variant": "RS70F65Q3TUT",
+    "category": "refrigerator",
+    "annual_kwh": 568,
+    "source_url": "https://www.samsung.com/africa_en/refrigerators/side-by-side/refrigerator-sbs-rs90f-basic-655l-silver-rs70f65q3tut/",
+    "refrigerator_l": 418,
+    "freezer_l": 237,
+    "verification": "verified",
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rs70f65q3tut/gallery/africa-en-rs90f-basic-rs70f65q3tut-550142345",
+    "image_source_url": "https://www.samsung.com/africa_en/refrigerators/side-by-side/refrigerator-sbs-rs90f-basic-655l-silver-rs70f65q3tut/",
+    "reference_images": [
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rs70f65q3tut/gallery/africa-en-rs90f-basic-rs70f65q3tut-550142345",
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rs70f65q3tut/gallery/africa-en-rs90f-basic-rs70f65q3tut-550142328"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "model": "RF48A4000M9",
+    "variant": "RF48A4000M9/MA",
+    "category": "refrigerator",
+    "annual_kwh": 311,
+    "source_url": "https://www.samsung.com/africa_en/refrigerators/french-door/rf4000tm-511l-silver-rf48a4000m9-ma/",
+    "refrigerator_l": 328,
+    "freezer_l": 140,
+    "verification": "verified",
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rf48a4000m9-ma/gallery/africa-en-twin-cooling-plus-rf48a4000m9-ma-533378748",
+    "image_source_url": "https://www.samsung.com/africa_en/refrigerators/french-door/rf4000tm-511l-silver-rf48a4000m9-ma/",
+    "reference_images": [
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rf48a4000m9-ma/gallery/africa-en-twin-cooling-plus-rf48a4000m9-ma-533378748",
+      "https://images.samsung.com/is/image/samsung/p6pim/africa_en/rf48a4000m9-ma/gallery/africa-en-twin-cooling-plus-rf48a4000m9-ma-533378729"
+    ]
+  }
+]

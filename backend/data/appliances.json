@@ -1,0 +1,164 @@
+[
+  {
+    "brand": "Samsung",
+    "model": "WW80CGC04DAE",
+    "category": "washer",
+    "energy_value": 0.473,
+    "energy_unit": "cycle",
+    "water_l_cycle": 48,
+    "capacity_kg": 8,
+    "rating": "A",
+    "standard": "EU 2019/2014 (Eco 40–60)",
+    "source_url": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-ww80cgc04daele-productfiche.pdf",
+    "verification": "verified",
+    "image_url": "https://media.4rgos.it/i/Argos/3416024_R_Z001A?h=440&qlt=70&w=750",
+    "image_source_url": "https://www.argos.co.uk/product/3416024"
+  },
+  {
+    "brand": "Samsung",
+    "model": "WW90CGC04DAE",
+    "category": "washer",
+    "energy_value": 0.444,
+    "energy_unit": "cycle",
+    "water_l_cycle": 50,
+    "capacity_kg": 9,
+    "rating": "A",
+    "standard": "EU 2019/2014 (Eco 40–60)",
+    "source_url": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-ww90cgc04daeeu-productfiche.pdf",
+    "verification": "verified",
+    "image_url": "https://media.4rgos.it/i/Argos/3416017_R_Z001A?h=440&qlt=70&w=750",
+    "image_source_url": "https://www.argos.co.uk/product/3416017"
+  },
+  {
+    "brand": "Samsung",
+    "model": "WW80CGC0EDAE",
+    "category": "washer",
+    "energy_value": 0.473,
+    "energy_unit": "cycle",
+    "water_l_cycle": 48,
+    "capacity_kg": 8,
+    "rating": "A",
+    "standard": "EU 2019/2014 (Eco 40–60)",
+    "source_url": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-ww80cgc0edaele-productfiche.pdf",
+    "verification": "verified",
+    "image_url": "https://www.a1.mk/documents/20126/4011623/WW80CGC0EDAELE_Front_White.png",
+    "image_source_url": "https://www.a1.mk/webshop/en/belatehnika/samsung-ww80cgc0edaele/1000061748"
+  },
+  {
+    "brand": "Samsung",
+    "model": "WW80FG3M05AW",
+    "category": "washer",
+    "energy_value": 0.473,
+    "energy_unit": "cycle",
+    "water_l_cycle": 48,
+    "capacity_kg": 8,
+    "rating": "A",
+    "standard": "EU 2019/2014 (Eco 40–60)",
+    "source_url": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-ww80fg3m05awep-productfiche.pdf",
+    "related_market_listing": "https://www.galaxy.mu/ww80fg3m05awnq.html",
+    "verification": "verified"
+  },
+  {
+    "brand": "Samsung",
+    "model": "WW90CGC0EDAE",
+    "category": "washer",
+    "energy_value": 0.444,
+    "energy_unit": "cycle",
+    "water_l_cycle": 50,
+    "capacity_kg": 9,
+    "rating": "A",
+    "standard": "EU 2019/2014 (Eco 40–60)",
+    "source_url": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-ww90cgc0edaele-productfiche.pdf",
+    "verification": "verified"
+  },
+  {
+    "brand": "Samsung",
+    "model": "WW80CGC04DAB",
+    "category": "washer",
+    "energy_value": 0.473,
+    "energy_unit": "cycle",
+    "water_l_cycle": 48,
+    "capacity_kg": 8,
+    "rating": "A",
+    "standard": "EU 2019/2014 (Eco 40–60)",
+    "source_url": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-ww80cgc04dabeu-productfiche.pdf",
+    "verification": "verified",
+    "image_url": "https://images.samsung.com/is/image/samsung/p6pim/uk/ww80cgc04dabeu/gallery/uk-ww5000c-476490-ww80cgc04dabeu-538634955",
+    "image_source_url": "https://www.samsung.com/uk/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-8kg-black-ww80cgc04dabeu/",
+    "reference_images": [
+      "https://images.samsung.com/is/image/samsung/p6pim/uk/ww80cgc04dabeu/gallery/uk-ww5000c-476490-ww80cgc04dabeu-538634955",
+      "https://images.samsung.com/is/image/samsung/p6pim/uk/ww80cgc04dabeu/gallery/uk-ww5000c-476490-ww80cgc04dabeu-543632411"
+    ]
+  },
+  {
+    "brand": "Samsung",
+    "model": "WW80T554DAN",
+    "category": "washer",
+    "energy_value": 0.545,
+    "energy_unit": "cycle",
+    "water_l_cycle": 48,
+    "capacity_kg": 8,
+    "rating": "B",
+    "standard": "EU 2019/2014 (Eco 40–60)",
+    "source_url": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-ww80t554dan-s1-productfiche.pdf",
+    "market_reference_url": "https://priceguru.mu/samsung-ww80t554dan-washing-machine-10080174-1.html",
+    "verification": "verified"
+  },
+  {
+    "brand": "Philips",
+    "model": "HD9200/91",
+    "category": "air_fryer",
+    "energy_value": 1400,
+    "energy_unit": "watts",
+    "source_url": "https://www.documents.philips.com/assets/20220330/7aaadf816dbb42209517ae6800f89393.pdf",
+    "related_market_listing": "https://www.comet.mu/products/details/HD9200/philips-hd9200-air-fryer-spetre-com",
+    "verification": "verified",
+    "image_url": "https://images.philips.com/is/image/philipsconsumer/vrs_dea414b3_1cb4_4b84_9b4dcf797315caca?$png$&wid=1200&hei=630",
+    "image_source_url": "https://www.usa.philips.com/c-p/HD9200_91/essential-airfryer",
+    "reference_images": [
+      "https://images.philips.com/is/image/philipsconsumer/vrs_dea414b3_1cb4_4b84_9b4dcf797315caca?$png$&wid=1200&hei=630"
+    ]
+  },
+  {
+    "brand": "Philips",
+    "model": "HD9252/91",
+    "category": "air_fryer",
+    "energy_value": 1400,
+    "energy_unit": "watts",
+    "source_url": "https://www.documents.philips.com/assets/20220614/195210983afa4070b60aaeb40052be64.pdf",
+    "verification": "verified",
+    "image_url": "https://images.philips.com/is/image/philipsconsumer/vrs_2f33f1f6_df4a_422d_a135c88b6c90aaef?$png$&wid=1200&hei=630",
+    "image_source_url": "https://www.usa.philips.com/c-p/HD9252_91/essential-airfryer",
+    "reference_images": [
+      "https://images.philips.com/is/image/philipsconsumer/vrs_2f33f1f6_df4a_422d_a135c88b6c90aaef?$png$&wid=1200&hei=630"
+    ]
+  },
+  {
+    "brand": "Philips",
+    "model": "HD9270/91",
+    "category": "air_fryer",
+    "energy_value": 2000,
+    "energy_unit": "watts",
+    "source_url": "https://www.documents.philips.com/assets/20211223/a842e8b7a929409bbca4ae070095b67d.pdf",
+    "verification": "verified",
+    "image_url": "https://images.philips.com/is/image/philipsconsumer/vrs_708fcd35_9dce_4860_832ac44dabdf2f21?$png$&wid=1200&hei=630",
+    "image_source_url": "https://www.usa.philips.com/c-p/HD9270_91/essential-airfryer-xl",
+    "reference_images": [
+      "https://images.philips.com/is/image/philipsconsumer/vrs_708fcd35_9dce_4860_832ac44dabdf2f21?$png$&wid=1200&hei=630"
+    ]
+  },
+  {
+    "brand": "Philips",
+    "model": "NA221/00",
+    "category": "air_fryer",
+    "energy_value": 1500,
+    "energy_unit": "watts",
+    "source_url": "https://tst.usa.philips.com/c-p/NA221_00/2000-series-airfryer-2000-series-44qt-silver",
+    "verification": "verified",
+    "image_url": "https://us.home-appliances.philips/cdn/shop/files/NA221_00_01__2200.jpg?v=1775568508",
+    "image_source_url": "https://www.usa.philips.com/c-p/NA221_00/2000-series-airfryer-2000-series-44qt-silver",
+    "reference_images": [
+      "https://us.home-appliances.philips/cdn/shop/files/NA221_00_01__2200.jpg?v=1775568508"
+    ]
+  }
+]

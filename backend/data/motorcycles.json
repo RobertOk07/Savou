@@ -1,0 +1,82 @@
+[
+  {
+    "brand": "Suzuki",
+    "model": "Avenis 125",
+    "variant": "UN125",
+    "category": "scooter",
+    "energy_value": 1.9,
+    "energy_unit": "litres_per_100km",
+    "standard": "WMTC",
+    "verification": "verified",
+    "source_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2024avenis125/",
+    "image_source_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2024avenis125/",
+    "image_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2024avenis125/img/colors_ph01_big.jpg",
+    "market_reference_url": "https://emcar.mu/product/motorcycles/suzuki-scooter-avenis-un125/",
+    "aliases": [
+      {
+        "name": "Avenis 125",
+        "exact": true
+      },
+      {
+        "name": "Avenis",
+        "exact": false
+      }
+    ]
+  },
+  {
+    "brand": "Suzuki",
+    "model": "SV650",
+    "variant": "SV650A",
+    "category": "motorcycle",
+    "energy_value": 4.1,
+    "energy_unit": "litres_per_100km",
+    "standard": "WMTC",
+    "verification": "verified",
+    "source_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2021sv650/",
+    "image_source_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2021sv650/",
+    "image_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2021sv650/images/sv650am1_ykv_right.jpg",
+    "market_reference_url": "https://emcar.mu/product/motorcycles/suzuki-sv-650a/",
+    "aliases": [
+      {
+        "name": "SV650",
+        "exact": false
+      }
+    ]
+  },
+  {
+    "brand": "Suzuki",
+    "model": "GSX-8R",
+    "variant": "GSX-800RQ",
+    "category": "motorcycle",
+    "energy_value": 4.2,
+    "energy_unit": "litres_per_100km",
+    "standard": "WMTC",
+    "verification": "verified",
+    "source_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2025gsx-8r/",
+    "image_source_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2025gsx-8r/",
+    "image_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2025gsx-8r/img/colors_ph01_big.jpg",
+    "market_reference_url": "https://emcar.mu/product/motorcycles/suzuki-gsx-800rq/",
+    "aliases": [
+      {
+        "name": "GSX-8R",
+        "exact": false
+      }
+    ]
+  },
+  {
+    "brand": "Suzuki",
+    "model": "Burgman Street 125EX",
+    "category": "scooter",
+    "energy_value": 1.9,
+    "energy_unit": "litres_per_100km",
+    "standard": "WMTC",
+    "source_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2026burgman-street-125ex/",
+    "verification": "verified",
+    "image_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2026burgman-street-125ex/img/colors_ph01_big.jpg",
+    "image_source_url": "https://www.globalsuzuki.com/motorcycle/smgs/products/2026burgman-street-125ex/",
+    "reference_images": [
+      "https://www.globalsuzuki.com/motorcycle/smgs/products/2026burgman-street-125ex/img/colors_ph01_big.jpg",
+      "https://www.globalsuzuki.com/motorcycle/smgs/products/2026burgman-street-125ex/img/colors_ph02_big.jpg"
+    ]
+  }
+]

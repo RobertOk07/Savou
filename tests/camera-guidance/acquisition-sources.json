@@ -1,0 +1,1377 @@
+[
+  {
+    "id": "rb29",
+    "group": "rb29fejncss",
+    "category": "refrigerator",
+    "format": "legacy",
+    "source": "https://images.samsung.com/is/content/samsung/p5/common/energylabel/common-energylabel-rb29fejncss-eg-energylabel.pdf",
+    "path": "work/m118/rb29.jpg",
+    "sha256": "9dc6fb1083232dd161137aec900bf09c74adaf84dbdb33dd13e470607b1ef442",
+    "split": "calibration"
+  },
+  {
+    "id": "rb31",
+    "group": "rb31",
+    "category": "refrigerator",
+    "format": "legacy",
+    "source": "https://images.samsung.com/is/content/samsung/p5/common/energylabel/common-energylabel-rb31her2bsa-ef-energylabel.pdf",
+    "path": "work/m118/rb31.jpg",
+    "sha256": "f90e9f8530401ee7fa95e96b6dd338a13f00495caec9c8ddf4469d6783742188",
+    "split": "calibration"
+  },
+  {
+    "id": "bosch",
+    "group": "boschwgg254zhgr",
+    "category": "washer",
+    "format": "current",
+    "source": "https://media3.bsh-group.com/Documents/energylabel/el-GR/WGG254ZHGR.pdf",
+    "path": "work/m118/bosch.jpg",
+    "sha256": "529759972db305ef6c17e1da74b84798bd88e03f2a9f888847a7142107e87139",
+    "split": "calibration"
+  },
+  {
+    "id": "tv",
+    "group": "tv",
+    "category": "display",
+    "format": "current",
+    "source": "https://images.samsung.com/is/content/samsung/p6/common/energylabel/common-energylabel-tq55q60dauxxc-energylabel.pdf",
+    "path": "work/m118/tv.jpg",
+    "sha256": "05892724216d6d5a54b334d5654c1ea2be134421d2053cba8ea2ea9092af5735",
+    "split": "calibration"
+  },
+  {
+    "id": "1593285",
+    "group": "haierhdpw5620anpduk",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1593285.pdf",
+    "path": "work/ocr7/eprel/1593285.jpg",
+    "sha256": "519e84fe085902c0da5e140eb11a3dd907fb64ad88c45d511d0206b1b8840778",
+    "split": "calibration"
+  },
+  {
+    "id": "1773999",
+    "group": "liebherricd5103994887451",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1773999.pdf",
+    "path": "work/ocr7/eprel/1773999.jpg",
+    "sha256": "41b9cd1d735feb2372c7e86ed62496e05eb5044b98cafac037d775cf3275532b",
+    "split": "calibration"
+  },
+  {
+    "id": "1776684",
+    "group": "liebherrird4521994886651",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1776684.pdf",
+    "path": "work/ocr7/eprel/1776684.jpg",
+    "sha256": "787dba0588a1afc20735be12e48268e864e72aa3eb4a57065e9ab2a5b3a923a9",
+    "split": "calibration"
+  },
+  {
+    "id": "1789408",
+    "group": "liebherrcbnsfc572i994908651",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1789408.pdf",
+    "path": "work/ocr7/eprel/1789408.jpg",
+    "sha256": "039603c53cac884006c18a25188abb6d035d4cd88853c996415b1eb8efb090c8",
+    "split": "calibration"
+  },
+  {
+    "id": "1874556",
+    "group": "liebherrsrsfd5230091695751",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1874556.pdf",
+    "path": "work/ocr7/eprel/1874556.jpg",
+    "sha256": "3f40264482437eaf8c98b073e61ada60f71841372573edcb61fefb4e6ed53de0",
+    "split": "calibration"
+  },
+  {
+    "id": "2084860",
+    "group": "hisenserb3k330saic",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2084860.pdf",
+    "path": "work/ocr7/eprel/2084860.jpg",
+    "sha256": "770b385ee848326e0439bb3509297cec06970136500b5a62e92e21a6f745ee41",
+    "split": "calibration"
+  },
+  {
+    "id": "2204279",
+    "group": "liebherricbnbi5153997210851",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2204279.pdf",
+    "path": "work/ocr7/eprel/2204279.jpg",
+    "sha256": "976ef40657f005c66f787ef273657b0b79837d5f2a49957e8fac2d708a1f821e",
+    "split": "calibration"
+  },
+  {
+    "id": "2285188",
+    "group": "haierhdpr1618cnpk",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2285188.pdf",
+    "path": "work/ocr7/eprel/2285188.jpg",
+    "sha256": "ea02a0896d6c82a4aa5076a789c4647bd388859aaaa0547db27aa51043281646",
+    "split": "calibration"
+  },
+  {
+    "id": "2475052",
+    "group": "hisenserb3n300neca",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2475052.pdf",
+    "path": "work/ocr7/eprel/2475052.jpg",
+    "sha256": "8cd11ebfbdc90812c611ca1156dc7647a278d80753a9fa278f1ad3fc0423ab3f",
+    "split": "calibration"
+  },
+  {
+    "id": "375902",
+    "group": "boschkis77afe0",
+    "category": "refrigerator",
+    "format": "legacy",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances/Label_375902.pdf",
+    "path": "work/ocr7/eprel/375902.jpg",
+    "sha256": "21d3b0205fb50b41c038984a7cbe800847ab9cff6453f64aef986617af86e603",
+    "split": "calibration"
+  },
+  {
+    "id": "384088",
+    "group": "haierhtr5619enmg",
+    "category": "refrigerator",
+    "format": "legacy",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances/Label_384088.pdf",
+    "path": "work/ocr7/eprel/384088.jpg",
+    "sha256": "b637c809767882ef76be0b5708e1e062c4c7b93ca7873be9b3cc156e762657f4",
+    "split": "calibration"
+  },
+  {
+    "id": "650018",
+    "group": "haierhtw7720enmb",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_650018.pdf",
+    "path": "work/ocr7/eprel/650018.jpg",
+    "sha256": "8c225a48f3cb715424a45d68934faed10cab76cd123c4f50423ee0edded99155",
+    "split": "calibration"
+  },
+  {
+    "id": "1079430",
+    "group": "lgelectronicsinc32lq63006la",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_1079430.pdf",
+    "path": "work/m118/1079430.jpg",
+    "sha256": "a742220a551820c82a23f44d7824501928f720986365b65d8df9a58aee32a0eb",
+    "split": "calibration"
+  },
+  {
+    "id": "2179756",
+    "group": "tcl85p7kx1",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2179756.pdf",
+    "path": "work/m118/2179756.jpg",
+    "sha256": "02cfcff96df6b77926fceea9c28f5d1c3682bb4f3b7b2094124622ae6ef27313",
+    "split": "calibration"
+  },
+  {
+    "id": "2229720",
+    "group": "lgelectronics43qned84a6c",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2229720.pdf",
+    "path": "work/m118/2229720.jpg",
+    "sha256": "0505b686e5057109687cd8607123df01505f395152f0707df2346de7a71681a6",
+    "split": "calibration"
+  },
+  {
+    "id": "2521102",
+    "group": "hisense55e7ds",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2521102.pdf",
+    "path": "work/m118/2521102.jpg",
+    "sha256": "2669831ddc697c7471cb861a9c1e732eb9485eec84026d6edc1be6857550e108",
+    "split": "calibration"
+  },
+  {
+    "id": "2618205",
+    "group": "lgelectronicsoled42c64la",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2618205.pdf",
+    "path": "work/m118/2618205.jpg",
+    "sha256": "d43a444ccfe87cc50af724c45d63b1894a8df93c2d2a10256011847bc031771a",
+    "split": "calibration"
+  },
+  {
+    "id": "2625040",
+    "group": "lgelectronics85qned70b6a",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2625040.pdf",
+    "path": "work/m118/2625040.jpg",
+    "sha256": "06425df504aea7f1efde1e7f2d60dc43f9a08f4c68af6e94d047ecbc0a3ba385",
+    "split": "calibration"
+  },
+  {
+    "id": "2035600",
+    "group": "wq1000wpsnova",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2035600.pdf",
+    "path": "work/m118/2035600.jpg",
+    "sha256": "03414bb0114a2286e9818b6ac0180b22e0477fe2113ae65b3f6ca10bbe5e92e0",
+    "split": "calibration"
+  },
+  {
+    "id": "2065028",
+    "group": "mielewsb363wcspwash8kg",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2065028.pdf",
+    "path": "work/m118/2065028.jpg",
+    "sha256": "40a6b4abac95c36d57d9ea54c4d206c5dbc4580f278a041450f7f43ffee70163",
+    "split": "calibration"
+  },
+  {
+    "id": "2071240",
+    "group": "electroluxefi743wx4w914496012",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2071240.pdf",
+    "path": "work/m118/2071240.jpg",
+    "sha256": "9d93f34ea3fb7e520360f8ce4df23cbf330ab1e52d677514236fc5a65c1c9206",
+    "split": "calibration"
+  },
+  {
+    "id": "2098702",
+    "group": "mielewea135wcs8kgactive",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2098702.pdf",
+    "path": "work/m118/2098702.jpg",
+    "sha256": "ff407d132ae0d27e9638a2d698ecc839246191b655d217b8e1f962827aa873c1",
+    "split": "calibration"
+  },
+  {
+    "id": "2256166",
+    "group": "powerpointp351412skwa",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2256166.pdf",
+    "path": "work/m118/2256166.jpg",
+    "sha256": "70887500b2e8ea8b40ea6a52c07325834105abd0c6da1e87f76fbe4579eca66f",
+    "split": "calibration"
+  },
+  {
+    "id": "2293814",
+    "group": "ew9f7417swcc",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2293814.pdf",
+    "path": "work/m118/2293814.jpg",
+    "sha256": "1f7c9916bd5fad1e168176270f7b69a49231894c34393c88968d48608ab522b1",
+    "split": "calibration"
+  },
+  {
+    "id": "2321504",
+    "group": "dayadsw71225m18a1",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2321504.pdf",
+    "path": "work/m118/2321504.jpg",
+    "sha256": "b95c54d6a383bea46fcbb2dc8f0d678e97f7115b88faf88fd43a2b432081cc1f",
+    "split": "calibration"
+  },
+  {
+    "id": "9811",
+    "group": "68069724hgt",
+    "category": "refrigerator",
+    "format": "legacy",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances/Label_9811.pdf",
+    "path": "work/m118/expansion/9811.jpg",
+    "sha256": "420578a231213ef06c69f6022d95bfce94bfe4fa50d096b7a31a753e26fecaca",
+    "split": "calibration"
+  },
+  {
+    "id": "225368",
+    "group": "bekotse1283",
+    "category": "refrigerator",
+    "format": "legacy",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances/Label_225368.pdf",
+    "path": "work/m118/expansion/225368.jpg",
+    "sha256": "6108d8c65bf7977fcf88433f71265dc0746970968fee4706a52dc0ca34f8f020",
+    "split": "calibration"
+  },
+  {
+    "id": "769775",
+    "group": "boschkir41nse0",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_769775.pdf",
+    "path": "work/m118/expansion/769775.jpg",
+    "sha256": "cf9ba0242de2cbc40f6b64381ac763519ff4bf14591a7aba2a0158b341538ce6",
+    "split": "calibration"
+  },
+  {
+    "id": "260425",
+    "group": "boschkge36alca",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_260425.pdf",
+    "path": "work/m118/expansion/260425.jpg",
+    "sha256": "1e8c1bddc2bb8a3e72a0e7a649d3373cafca307a85b38d20963f7cfabe21a34d",
+    "split": "calibration"
+  },
+  {
+    "id": "386047",
+    "group": "okofk524f",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_386047.pdf",
+    "path": "work/m118/expansion/386047.jpg",
+    "sha256": "7da27ad89b8aaa668246f57bb60fd4d30e1e2f85bc735b6e6943acf003cf3013",
+    "split": "calibration"
+  },
+  {
+    "id": "1335279",
+    "group": "boschgsn36cwep",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1335279.pdf",
+    "path": "work/m118/expansion/1335279.jpg",
+    "sha256": "cf7c4bd630bef8d4e796ba673165c5abbb0a6b1d1f73e8389f34dd9144a8ea7b",
+    "split": "calibration"
+  },
+  {
+    "id": "260492",
+    "group": "boschkgn39eidq",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_260492.pdf",
+    "path": "work/m118/expansion/260492.jpg",
+    "sha256": "c23d8c2a745a9681a9a4abd6ac66a7a7fda6fc739513317f73c4aec980d5759f",
+    "split": "calibration"
+  },
+  {
+    "id": "2227724",
+    "group": "samsungbrb70f30aef0",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2227724.pdf",
+    "path": "work/m118/expansion/2227724.jpg",
+    "sha256": "0eba69f125be01b735cadb3465a01d548bbdfa3376f5d943602d45d9248319b1",
+    "split": "calibration"
+  },
+  {
+    "id": "1447077",
+    "group": "boschkad93abep",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1447077.pdf",
+    "path": "work/m118/expansion/1447077.jpg",
+    "sha256": "ed3345a9e9394a4c5fc74d2f9f8ac7ca789714e80cedd9876115f1b2cd8589c1",
+    "split": "calibration"
+  },
+  {
+    "id": "2057476",
+    "group": "okofr311dw",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2057476.pdf",
+    "path": "work/m118/expansion/2057476.jpg",
+    "sha256": "65153d1fd2f34d2774db2965a051a864a1c3ee1f7f6847defc9550dd4256c788",
+    "split": "calibration"
+  },
+  {
+    "id": "2190536",
+    "group": "boschkgn392lagg",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2190536.pdf",
+    "path": "work/m118/expansion/2190536.jpg",
+    "sha256": "c97c65a83ac85a76235f9ec9d59dfcc1682ddf27f752d998badd8cd305630262",
+    "split": "calibration"
+  },
+  {
+    "id": "1228481",
+    "group": "bekob3w5841iw7178587700",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1228481.pdf",
+    "path": "work/m118/expansion/1228481.jpg",
+    "sha256": "f32556384620a77a4a52657bbe1d40ee8cbd4221d48ce590333e503c0fdce345",
+    "split": "calibration"
+  },
+  {
+    "id": "1942835",
+    "group": "b3wfu49415wbes",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1942835.pdf",
+    "path": "work/m118/expansion/1942835.jpg",
+    "sha256": "73a35bd2ef16a4601948f6967d2e77f2876244927ec1bd06ed97938bf95c2509",
+    "split": "calibration"
+  },
+  {
+    "id": "1949776",
+    "group": "candybs410b10s",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1949776.pdf",
+    "path": "work/m118/expansion/1949776.jpg",
+    "sha256": "bc22d1d619eb12077020460ba08e0bed63b13b0cc1ad4e24c38da9cdaf440c7d",
+    "split": "calibration"
+  },
+  {
+    "id": "1956457",
+    "group": "bekowtik741227123983500",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1956457.pdf",
+    "path": "work/m118/expansion/1956457.jpg",
+    "sha256": "c072bdd0392ea944cf26b02d00413a9f028d1e9679796e3989e635a0d0a0ffa9",
+    "split": "calibration"
+  },
+  {
+    "id": "2564382",
+    "group": "haierhw100b14367eu1",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2564382.pdf",
+    "path": "work/m118/expansion/2564382.jpg",
+    "sha256": "7366a132d6a1bf30c29326aae4bd2021c27c08fe9f2e34b4e2449f4450252150",
+    "split": "calibration"
+  },
+  {
+    "id": "298366",
+    "group": "wue6512xwst",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_298366.pdf",
+    "path": "work/m118/expansion/298366.jpg",
+    "sha256": "94a9401ec82f5a8d87ac55dd748a4337c941745bd6102e621f827513dbd908ac",
+    "split": "calibration"
+  },
+  {
+    "id": "333833",
+    "group": "hooverhwq58ambs1s",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_333833.pdf",
+    "path": "work/m118/expansion/333833.jpg",
+    "sha256": "60178b16073da8a4c832989f736249d71eecc9bc2cafe24fa9246e7a0e45dd94",
+    "split": "calibration"
+  },
+  {
+    "id": "1550844",
+    "group": "philips40b1u6903ch",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_1550844.pdf",
+    "path": "work/m118/expansion/1550844.jpg",
+    "sha256": "ce06a307780afe8baf6e495fb37ee6678bef4605271531cacc48a8b796634344",
+    "split": "calibration"
+  },
+  {
+    "id": "1779416",
+    "group": "sonyfw98bz53l",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_1779416.pdf",
+    "path": "work/m118/expansion/1779416.jpg",
+    "sha256": "d142fe4293c952a44ec3b1ba7ebe75c2ead4cc8d52fe4aadebb75ead09a98de3",
+    "split": "calibration"
+  },
+  {
+    "id": "2349942",
+    "group": "philips85mled91012",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2349942.pdf",
+    "path": "work/m118/expansion/2349942.jpg",
+    "sha256": "b37f253328582d59decff59bac565c43551f014a3b8c3ecbc43e7a3ff2bae468",
+    "split": "calibration"
+  },
+  {
+    "id": "2767788",
+    "group": "philips75pqs861112",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2767788.pdf",
+    "path": "work/m118/expansion/2767788.jpg",
+    "sha256": "b5a49e4bd9042ab832d3a83dfa155a0e0868d04564c99178a1b98070d5ca4543",
+    "split": "calibration"
+  },
+  {
+    "id": "2571818",
+    "group": "samsungue65u7000hk",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2571818.pdf",
+    "path": "tests/camera-guidance/fixtures/2571818.png",
+    "sha256": "6eeaa8850d37ff8e947caff12e253982fc6821095eb3ed9fce3709491cb9ee66",
+    "split": "calibration"
+  },
+  {
+    "id": "1469047",
+    "group": "samsungqe55s95cat",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_1469047.pdf",
+    "path": "tests/camera-guidance/fixtures/1469047.png",
+    "sha256": "dc3c1a5fc54ea8e2d91e03e44d2eba0c6c27faf607a7abf593f75312f371b5fd",
+    "split": "calibration"
+  },
+  {
+    "id": "1426466",
+    "group": "lgelectronicsoled48c32la",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_1426466.pdf",
+    "path": "work/acquisition/sources/1426466.jpg",
+    "sha256": "10bf61398f2354edda664e2618b460143c3dad835f0e8cad455aaa547244f36b",
+    "split": "calibration"
+  },
+  {
+    "id": "1864591",
+    "group": "lgelectronicsoled55c44la",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_1864591.pdf",
+    "path": "work/acquisition/sources/1864591.jpg",
+    "sha256": "b90d68750f2072d16eb8200ab8d82fcaddb8e4fbf8daae2aeb2a8f32915c1597",
+    "split": "calibration"
+  },
+  {
+    "id": "2179801",
+    "group": "tcl32s5kx1",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2179801.pdf",
+    "path": "work/acquisition/sources/2179801.jpg",
+    "sha256": "ee084e4e86c2738a856269d046e94f749030b17eabad71fd8146ff05a6f9222f",
+    "split": "held-out"
+  },
+  {
+    "id": "2204697",
+    "group": "samsungue40f6000fk",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2204697.pdf",
+    "path": "work/acquisition/sources/2204697.jpg",
+    "sha256": "8edc92e115ee60b6e7bd56a152fdb49bb056a2f63a21f5218957da5d3fe05930",
+    "split": "held-out"
+  },
+  {
+    "id": "2205121",
+    "group": "samsungqe55s93fae",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2205121.pdf",
+    "path": "work/acquisition/sources/2205121.jpg",
+    "sha256": "a3bb850cd97c678f3a726843d7c97b1f91deb4390fc010d35540dd8397b5fc83",
+    "split": "held-out"
+  },
+  {
+    "id": "2216878",
+    "group": "tcl65p6kukx7",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2216878.pdf",
+    "path": "work/acquisition/sources/2216878.jpg",
+    "sha256": "953a96153c5e1694af9b75e6c6613762d2f75d1bcebd2641eaf1a7ba78282928",
+    "split": "held-out"
+  },
+  {
+    "id": "2221844",
+    "group": "lgelectronics65qned87a3b",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2221844.pdf",
+    "path": "work/acquisition/sources/2221844.jpg",
+    "sha256": "e0f4b23cccb74a5bf891aecd8dc9d5617218836ba335a42684cc7bced101c923",
+    "split": "calibration"
+  },
+  {
+    "id": "2230368",
+    "group": "lgelectronics65qned93a6a",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2230368.pdf",
+    "path": "work/acquisition/sources/2230368.jpg",
+    "sha256": "aac2ef1ddc66a130eef574d4c3c000258474bdabf37c0146877431512ff2f0b9",
+    "split": "held-out"
+  },
+  {
+    "id": "2250674",
+    "group": "tcl55v6cukxc",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2250674.pdf",
+    "path": "work/acquisition/sources/2250674.jpg",
+    "sha256": "658a38b079f87a2fcebfbdef14b4ae77f0d5374db2b65f57feef483acc6d0bae",
+    "split": "held-out"
+  },
+  {
+    "id": "2293365",
+    "group": "lgelectronics55ul3qe",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2293365.pdf",
+    "path": "work/acquisition/sources/2293365.jpg",
+    "sha256": "76cb7ebe7e400acf27ffdbafbd5a4e5a05694940a938e7334df4cbefb3899013",
+    "split": "calibration"
+  },
+  {
+    "id": "2327134",
+    "group": "tcl55t8cukx2",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2327134.pdf",
+    "path": "work/acquisition/sources/2327134.jpg",
+    "sha256": "88ea9660b6998155ba7ac1d3432817fdb1be1f16beba3d5072266be46eb8cd3f",
+    "split": "held-out"
+  },
+  {
+    "id": "2410525",
+    "group": "tcl50v6cxb",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2410525.pdf",
+    "path": "work/acquisition/sources/2410525.jpg",
+    "sha256": "fb2bbec8b209ee5efd4b0dc9ea8a9d1d8b91cbea13f7b2f83fa1e0d02592a94d",
+    "split": "held-out"
+  },
+  {
+    "id": "2543503",
+    "group": "tcl43p7lxb",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2543503.pdf",
+    "path": "work/acquisition/sources/2543503.jpg",
+    "sha256": "fa2cdd2ccc4124de82d6a3db030c09a0cb1319bc2138ca66b547ce3354d7ee9b",
+    "split": "calibration"
+  },
+  {
+    "id": "2545369",
+    "group": "tcl55qled810lx1",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2545369.pdf",
+    "path": "work/acquisition/sources/2545369.jpg",
+    "sha256": "05095d168f1a06f59b24be70e4ea37ed29d47e4432caa4a6d26b692a4098ee54",
+    "split": "held-out"
+  },
+  {
+    "id": "2584121",
+    "group": "lgelectronics85nu850b6la",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2584121.pdf",
+    "path": "work/acquisition/sources/2584121.jpg",
+    "sha256": "e5c290f38a233c08e430fadfe27218066057b5d8cd22ffb466befa52960f11e6",
+    "split": "held-out"
+  },
+  {
+    "id": "2621538",
+    "group": "tcl85q7dukxb",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2621538.pdf",
+    "path": "work/acquisition/sources/2621538.jpg",
+    "sha256": "48f396db90cad18c32ff87d92d70d62f93649047d6894cef9326101d07817c65",
+    "split": "calibration"
+  },
+  {
+    "id": "2627925",
+    "group": "tcl55msqled85lxb",
+    "category": "display",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/electronicdisplays/Label_2627925.pdf",
+    "path": "work/acquisition/sources/2627925.jpg",
+    "sha256": "ac82d378ae48e5d7b4e9832b0ff1160221ceb9a3e769c6091bab449207902b9a",
+    "split": "calibration"
+  },
+  {
+    "id": "1048569",
+    "group": "mielef2413vi",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1048569.pdf",
+    "path": "work/acquisition/sources/1048569.jpg",
+    "sha256": "a0c39d329bf4e38cd53cd34845d7e4f115b22de08a05d72426bcd0dcccf8f0b9",
+    "split": "calibration"
+  },
+  {
+    "id": "1079378",
+    "group": "mielekd7714eactive",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1079378.pdf",
+    "path": "work/acquisition/sources/1079378.jpg",
+    "sha256": "f2cb5af7d8c6c870cd1ae9ac57c30c6aa0b3e649684fd712b06287ce9e9e8bee",
+    "split": "held-out"
+  },
+  {
+    "id": "1322164",
+    "group": "liebherrwsbli5231993858951",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1322164.pdf",
+    "path": "work/acquisition/sources/1322164.jpg",
+    "sha256": "fac90e2888d890d843cb5c9521e53978c4a8349cffc61668392c16c752947d42",
+    "split": "held-out"
+  },
+  {
+    "id": "1426430",
+    "group": "hisenserq758n4swse",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1426430.pdf",
+    "path": "work/acquisition/sources/1426430.jpg",
+    "sha256": "13590368b1ba98b1c10802398418abdabd7985c5daf609d314668275b01e7916",
+    "split": "calibration"
+  },
+  {
+    "id": "1444135",
+    "group": "hisenserq760n4sase",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1444135.pdf",
+    "path": "work/acquisition/sources/1444135.jpg",
+    "sha256": "331333b62408dce0ec409349bfe029e447c235f6ba6e267dfe2a4cb1449d3a0a",
+    "split": "held-out"
+  },
+  {
+    "id": "1515293",
+    "group": "hisensemur52151se",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1515293.pdf",
+    "path": "work/acquisition/sources/1515293.jpg",
+    "sha256": "3d885f2acdd9dd50e46b4dc091f6c4f5cd2d3500bd34185a1b936f91c7e7fdaf",
+    "split": "held-out"
+  },
+  {
+    "id": "1644504",
+    "group": "hisensers818n4tfc",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1644504.pdf",
+    "path": "work/acquisition/sources/1644504.jpg",
+    "sha256": "cd0ff408d1da8a9d7bdef44937662d9680e39a1121dbe9824f138cbff84aae81",
+    "split": "held-out"
+  },
+  {
+    "id": "1658274",
+    "group": "liebherrwkes653996911951",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1658274.pdf",
+    "path": "work/acquisition/sources/1658274.jpg",
+    "sha256": "1e954c1f73d80824c2b3e3279ad1f4d0e63636fc6a14f4396d1aa8fe696f65aa",
+    "split": "calibration"
+  },
+  {
+    "id": "1665280",
+    "group": "hisenserq5p470smie",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1665280.pdf",
+    "path": "work/acquisition/sources/1665280.jpg",
+    "sha256": "83fde3e83d7e23a42f00eb5ed40e7536e7ec9811d0c9109c9aebb5b10902fedc",
+    "split": "held-out"
+  },
+  {
+    "id": "1749184",
+    "group": "mielekfn7785c",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1749184.pdf",
+    "path": "work/acquisition/sources/1749184.jpg",
+    "sha256": "1b759731105b1a6d63d94c11082e9d5829960d014c6bb19bca0b0bf6f9b664f7",
+    "split": "held-out"
+  },
+  {
+    "id": "1772727",
+    "group": "liebherrsfnsfd5227995495951",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1772727.pdf",
+    "path": "work/acquisition/sources/1772727.jpg",
+    "sha256": "c5a80782f8b106de00a9ffd16f3666626be8e5ae12c192db5090814664e4de3e",
+    "split": "calibration"
+  },
+  {
+    "id": "1776693",
+    "group": "liebherrird4101994885851",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1776693.pdf",
+    "path": "work/acquisition/sources/1776693.jpg",
+    "sha256": "bf1bf191b94ab3eb1d43828b7b4d149fa757d5953d846c357b97ae78d03aece9",
+    "split": "held-out"
+  },
+  {
+    "id": "1776735",
+    "group": "liebherrirc3920994880551",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1776735.pdf",
+    "path": "work/acquisition/sources/1776735.jpg",
+    "sha256": "b83d24fa08376ef627f90f5f10a3cf89d58304a6206926f5d3509f54c0ae0878",
+    "split": "held-out"
+  },
+  {
+    "id": "1816442",
+    "group": "liebherrcbnsdb575i994913151",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1816442.pdf",
+    "path": "work/acquisition/sources/1816442.jpg",
+    "sha256": "bad141003feb91df9c02c94df1c80cec51cd452f3d7d9e0f112f2235daadb3e5",
+    "split": "calibration"
+  },
+  {
+    "id": "1823731",
+    "group": "liebherrecbne8872994876251",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1823731.pdf",
+    "path": "work/acquisition/sources/1823731.jpg",
+    "sha256": "db4061781e4659391ccd4baccf9f1ce0f47ca18d4e46ca9a39e8afb412794b37",
+    "split": "held-out"
+  },
+  {
+    "id": "1840356",
+    "group": "liebherrcfd2505997006151",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_1840356.pdf",
+    "path": "work/acquisition/sources/1840356.jpg",
+    "sha256": "427388169e35bc1412deb7004c0da84b6b2c4841f854f7bf13140dfe8d097b28",
+    "split": "held-out"
+  },
+  {
+    "id": "2017817",
+    "group": "mielekfn7844c",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2017817.pdf",
+    "path": "work/acquisition/sources/2017817.jpg",
+    "sha256": "7b5e0dd01be73a394451317ef46ae7957b6a166f94592ad8bb7d39394dc0746f",
+    "split": "held-out"
+  },
+  {
+    "id": "2066121",
+    "group": "liebherricnd5603999412251",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2066121.pdf",
+    "path": "work/acquisition/sources/2066121.jpg",
+    "sha256": "af4f2711e38f9cf93e3facedcda1b962f63d78cdc80724f3cc49e16d64ec1b1f",
+    "split": "held-out"
+  },
+  {
+    "id": "2068194",
+    "group": "hisenserb5k330gsfc",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2068194.pdf",
+    "path": "work/acquisition/sources/2068194.jpg",
+    "sha256": "ea3311e0263582ae3e71071c7524eab4d9cb5d6e6bbda632f63fc05d868e1ce2",
+    "split": "held-out"
+  },
+  {
+    "id": "2077970",
+    "group": "hisenseft3k310safc",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2077970.pdf",
+    "path": "work/acquisition/sources/2077970.jpg",
+    "sha256": "bbf776daaa4cf5b9f7af4ac8d95d80b1fc658ae27510b91048cc977792b6d139",
+    "split": "held-out"
+  },
+  {
+    "id": "2148940",
+    "group": "fridgemastermc55wd24ewsa",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2148940.pdf",
+    "path": "work/acquisition/sources/2148940.jpg",
+    "sha256": "39db77fb43e86dc6d39a3ca725e1a8f08ec33b44f02152a391f7315c53ee1297",
+    "split": "held-out"
+  },
+  {
+    "id": "2150010",
+    "group": "hisenserb5b250sswc",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2150010.pdf",
+    "path": "work/acquisition/sources/2150010.jpg",
+    "sha256": "3b3a7af3f9d11db97b00376e38e7300c59fe9f7cacd5f9c245dc4c7c259dc896",
+    "split": "calibration"
+  },
+  {
+    "id": "2601685",
+    "group": "indesitincf3084e",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2601685.pdf",
+    "path": "work/acquisition/sources/2601685.jpg",
+    "sha256": "06804122a23eb424a131955c55ca6092512823e3604ae30044fabf18e460e65f",
+    "split": "calibration"
+  },
+  {
+    "id": "2693249",
+    "group": "liebherricbnc7623999412851",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_2693249.pdf",
+    "path": "work/acquisition/sources/2693249.jpg",
+    "sha256": "c3b803d73010481d2eabcb552b9cbd3353314e03dc1603aa24269a833ecabe00",
+    "split": "calibration"
+  },
+  {
+    "id": "270305",
+    "group": "liebherrtp1410993052151",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_270305.pdf",
+    "path": "work/acquisition/sources/270305.jpg",
+    "sha256": "020d5a35394a70abc9db33e01b6aa6be4328672231e02b1c26d31132199ad96f",
+    "split": "calibration"
+  },
+  {
+    "id": "314508",
+    "group": "hisenserb390n4bc20",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_314508.pdf",
+    "path": "work/acquisition/sources/314508.jpg",
+    "sha256": "04c334fee45bb4467c27767848d97f0380886d74fec66b686ddaef0948645c28",
+    "split": "held-out"
+  },
+  {
+    "id": "336863",
+    "group": "hisenserf540n4sbf2",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_336863.pdf",
+    "path": "work/acquisition/sources/336863.jpg",
+    "sha256": "37875374342bb76db1895e74165b1b7ad778fac4f4f9d69a760ebd60b0a0de48",
+    "split": "held-out"
+  },
+  {
+    "id": "378070",
+    "group": "liebherrcff1870993860151",
+    "category": "refrigerator",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/refrigeratingappliances2019/Label_378070.pdf",
+    "path": "work/acquisition/sources/378070.jpg",
+    "sha256": "4328661af5fa7fd2ac7ab26283781d7110e6e8d835b126a624bbbe7b0c655422",
+    "split": "calibration"
+  },
+  {
+    "id": "419598",
+    "group": "50091464ch1",
+    "category": "washer",
+    "format": "legacy",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines/Label_419598.pdf",
+    "path": "work/acquisition/sources/419598.jpg",
+    "sha256": "dc07db77b6d4e8236d927d37865faff064bf5d8c000818b82317a6851aa4ac6a",
+    "split": "held-out"
+  },
+  {
+    "id": "1169583",
+    "group": "gorenjegorwnhpi62scs",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1169583.pdf",
+    "path": "work/acquisition/sources/1169583.jpg",
+    "sha256": "0756653df3189abfc86ff3c4c4bc35609c49ffe665b874e8ccf3af7118e6120f",
+    "split": "held-out"
+  },
+  {
+    "id": "1221958",
+    "group": "askow4096rw3",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1221958.pdf",
+    "path": "work/acquisition/sources/1221958.jpg",
+    "sha256": "b55def60aa1eb885bb4a9cd6f15117887a52459d359be83487c97045cf3b075b",
+    "split": "calibration"
+  },
+  {
+    "id": "1267235",
+    "group": "gorenjewam74ap",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1267235.pdf",
+    "path": "work/acquisition/sources/1267235.jpg",
+    "sha256": "37cd7424f31449705626703921f271760bc4fbdbb31571e55b35d02a4910d597",
+    "split": "held-out"
+  },
+  {
+    "id": "1520682",
+    "group": "sbsb45381",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1520682.pdf",
+    "path": "work/acquisition/sources/1520682.jpg",
+    "sha256": "2cb88fedf90a633a82c87304a4fcee2b333eceae4761a6a46118bd4c46e9df3d",
+    "split": "held-out"
+  },
+  {
+    "id": "1566623",
+    "group": "hisensewf3s7021bw",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1566623.pdf",
+    "path": "work/acquisition/sources/1566623.jpg",
+    "sha256": "8a149a51272b657bdbed6f9e20e94c1e98f828402665a7061fc57f7395f03979",
+    "split": "calibration"
+  },
+  {
+    "id": "1612014",
+    "group": "gorenjewnhpi84apsde",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1612014.pdf",
+    "path": "work/acquisition/sources/1612014.jpg",
+    "sha256": "b5fc8de7b7e5c6d8d24070719ad36d4533db7e85076fa44aa99cfe9663e3c333",
+    "split": "held-out"
+  },
+  {
+    "id": "1786395",
+    "group": "gorenjewnhai84apspl",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1786395.pdf",
+    "path": "work/acquisition/sources/1786395.jpg",
+    "sha256": "e35b38b4333dab969cefa6d07c6c82eeb941fc23c5bd2384c99b54527ad2830a",
+    "split": "held-out"
+  },
+  {
+    "id": "1872000",
+    "group": "gorenjewpnei94a1swifi",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1872000.pdf",
+    "path": "work/acquisition/sources/1872000.jpg",
+    "sha256": "d9cb777ed04943c0fcb2bee11f406a5f4ebb38e1c56e49196537d3c9bd2ef224",
+    "split": "held-out"
+  },
+  {
+    "id": "1909413",
+    "group": "gorenjewpnei84saswifi",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1909413.pdf",
+    "path": "work/acquisition/sources/1909413.jpg",
+    "sha256": "dea099ceee4098c2a5dee42dc0e61efbbe1ddd1a1d2083db2d0c5091d9f7ba4f",
+    "split": "calibration"
+  },
+  {
+    "id": "1933353",
+    "group": "gorenjewns14a4twifi",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1933353.pdf",
+    "path": "work/acquisition/sources/1933353.jpg",
+    "sha256": "30c205012a2618c8891fa9b1cb4654d99f402770b874a8cf50fd6d616f3cdb07",
+    "split": "calibration"
+  },
+  {
+    "id": "1939177",
+    "group": "gorenjewpnei72a1swifi",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1939177.pdf",
+    "path": "work/acquisition/sources/1939177.jpg",
+    "sha256": "528859713f60035b0f4f742a9f92104978441c72fd3b89064f273c7fc56de57c",
+    "split": "held-out"
+  },
+  {
+    "id": "1942848",
+    "group": "b3w31041w",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1942848.pdf",
+    "path": "work/acquisition/sources/1942848.jpg",
+    "sha256": "bee4c2e99e7d597d26ddca7c2aa5958aa042260083072bb7c336830ca06932cc",
+    "split": "held-out"
+  },
+  {
+    "id": "1985924",
+    "group": "boschwgb256a41",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1985924.pdf",
+    "path": "work/acquisition/sources/1985924.jpg",
+    "sha256": "25740781ce907d58d6b04730fbf7d1a27054c8bcec4650406d816ad6773263f2",
+    "split": "calibration"
+  },
+  {
+    "id": "1994909",
+    "group": "powerpointp35106skwa",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_1994909.pdf",
+    "path": "work/acquisition/sources/1994909.jpg",
+    "sha256": "87a875217d7de3ccd6321bcb3162716cb207fc00cf21405fc3bcc040fb0d8210",
+    "split": "held-out"
+  },
+  {
+    "id": "2105881",
+    "group": "gorenjew3ngpi72sbs",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2105881.pdf",
+    "path": "work/acquisition/sources/2105881.jpg",
+    "sha256": "a4ce7a87a3140631e9db5dcbbf7baf6bfca848591999442e3d050be0e656c75f",
+    "split": "calibration"
+  },
+  {
+    "id": "2339917",
+    "group": "electroluxefi622e14e914932086",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2339917.pdf",
+    "path": "work/acquisition/sources/2339917.jpg",
+    "sha256": "6ae1e9edf308324c16ab7c2ff9a4ec842d3e64a0567a6ece3a3418f1e39b9087",
+    "split": "calibration"
+  },
+  {
+    "id": "2505248",
+    "group": "gorenjew5g474a2p1",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2505248.pdf",
+    "path": "work/acquisition/sources/2505248.jpg",
+    "sha256": "631a28ca94abc4dbae5b97e37f5e68418e6f0cc9fe8554cb98b20a8fc3c9bfa5",
+    "split": "held-out"
+  },
+  {
+    "id": "2505255",
+    "group": "gorenjew5g484a3p1",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2505255.pdf",
+    "path": "work/acquisition/sources/2505255.jpg",
+    "sha256": "f845c4ca57ddcab9ce78f889da8b9e0b125192b69c75ae9a60aced72be7643a2",
+    "split": "calibration"
+  },
+  {
+    "id": "2546351",
+    "group": "aeglr87baden914505427",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2546351.pdf",
+    "path": "work/acquisition/sources/2546351.jpg",
+    "sha256": "bab57d31fd72ae1d0d6357b9a2a22896660993f5f9229938729335d470b0606a",
+    "split": "held-out"
+  },
+  {
+    "id": "2660791",
+    "group": "boschwgb266acsn",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2660791.pdf",
+    "path": "work/acquisition/sources/2660791.jpg",
+    "sha256": "a7ad192b306f3075721b4f3b517adab6bc700a8104b6ec92de75fcec596c7f7e",
+    "split": "calibration"
+  },
+  {
+    "id": "2757615",
+    "group": "beckenbwm10492wh",
+    "category": "washer",
+    "format": "current",
+    "source": "https://eprel.ec.europa.eu/labels/washingmachines2019/Label_2757615.pdf",
+    "path": "work/acquisition/sources/2757615.jpg",
+    "sha256": "774c5f51385bda300661406ab240076eaab2296200b29739511f22a08502332e",
+    "split": "held-out"
+  },
+  {
+    "id": "miele",
+    "group": "miele",
+    "category": "rating-plate",
+    "format": "photo",
+    "source": "https://commons.wikimedia.org/wiki/File:MieleTommelwaschmaschineH3aTypenschild.jpg",
+    "path": "work/acquisition/sources/miele-plate.png",
+    "sha256": "85541adb569a35b4470cdb5de21c84ddb2359f4b0ea5bef31159e2b8c63b32d3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/MieleTommelwaschmaschineH3aTypenschild.jpg",
+    "credit": "HelgeRieder",
+    "license": "CC BY-SA 4.0",
+    "split": "held-out"
+  },
+  {
+    "id": "wa61",
+    "group": "wa61",
+    "category": "rating-plate",
+    "format": "photo",
+    "source": "https://commons.wikimedia.org/wiki/File:Typenschild_einer_WA_61.jpg",
+    "path": "work/acquisition/sources/wa61.jpg",
+    "sha256": "553d2078e7b5f0c85794ccda4e5250030b21a51f00dc542730ffa06e54f6b6e3",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Typenschild_einer_WA_61.jpg",
+    "credit": "Pascha65",
+    "license": "CC BY-SA 4.0",
+    "split": "calibration"
+  },
+  {
+    "id": "romo",
+    "group": "romo",
+    "category": "rating-plate",
+    "format": "photo",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%BDrobn%C3%AD_%C5%A1t%C3%ADtek_pra%C4%8Dky_ROMO.JPG",
+    "path": "work/acquisition/sources/romo.jpg",
+    "sha256": "888ab83cb27ea30a6954978f7d4a2852a0907c4f31faff530919db603dcd1fe8",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/V%C3%BDrobn%C3%AD_%C5%A1t%C3%ADtek_pra%C4%8Dky_ROMO.JPG",
+    "credit": "Juan de Vojníkov",
+    "license": "CC BY-SA 3.0",
+    "split": "calibration"
+  },
+  {
+    "id": "miele2",
+    "group": "miele2",
+    "category": "negative",
+    "format": "photo",
+    "source": "https://commons.wikimedia.org/wiki/File:Miele_Wa75T1El2_H2a.jpg",
+    "path": "work/acquisition/sources/miele2.jpg",
+    "sha256": "ce50e524af82479d37d02cfcaf4c31f7396c16bb16ecf12987e4dcd2577b207e",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Miele_Wa75T1El2_H2a.jpg",
+    "credit": "HelgeRieder",
+    "license": "CC BY-SA 4.0",
+    "split": "held-out"
+  },
+  {
+    "id": "oven-control",
+    "group": "oven-control",
+    "category": "negative",
+    "format": "photo",
+    "source": "https://commons.wikimedia.org/wiki/File:Mikrowelle.jpg",
+    "path": "work/acquisition/sources/oven-control.jpg",
+    "sha256": "bbf9103335f3a7048522eddac0c9521914a29420574483cce8946c2fff968cc0",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Mikrowelle.jpg",
+    "credit": "Mayerbach GmbH",
+    "license": "CC BY-SA 4.0",
+    "split": "held-out"
+  },
+  {
+    "id": "mandine",
+    "group": "mandine",
+    "category": "rating-plate",
+    "format": "photo",
+    "source": "User-supplied appliance rating plate",
+    "path": "backend/test_fixtures/mandine-maf1350-21.png",
+    "sha256": "63f53f25f88afa346eb4bf61584942cf4813cfee89f51b1216c25fe495d1f703",
+    "split": "calibration"
+  },
+  {
+    "id": "cookworks-photo-old",
+    "group": "cookworks-photo-old",
+    "category": "negative",
+    "format": "photo",
+    "source": "Existing user-approved local benchmark or acceptance fixture",
+    "path": "work/m118/cookworks-photo-old.jpg",
+    "sha256": "4c88d23cfbf97978e5087fc8e0aafff13fe98813af072d23ed523cf20b6f3a83",
+    "split": "calibration"
+  },
+  {
+    "id": "washer-photo-new",
+    "group": "washer-photo-new",
+    "category": "negative",
+    "format": "photo",
+    "source": "Existing user-approved local benchmark or acceptance fixture",
+    "path": "work/m118/washer-photo-new.jpg",
+    "sha256": "2a083bccf050a77046b881b3cb753d5640b3ba34574f9320e78193da52670fcc",
+    "split": "held-out"
+  },
+  {
+    "id": "toaster-preview",
+    "group": "toaster-preview",
+    "category": "negative",
+    "format": "photo",
+    "source": "Existing user-approved local benchmark or acceptance fixture",
+    "path": "work/m118/toaster-preview.jpg",
+    "sha256": "15535b0713f347eea1c105235540207354583d4cd93b433e653a9849e723f57e",
+    "split": "calibration"
+  },
+  {
+    "id": "avenis-preview",
+    "group": "avenis-preview",
+    "category": "negative",
+    "format": "photo",
+    "source": "Existing user-approved local benchmark or acceptance fixture",
+    "path": "work/m118/avenis-preview.jpg",
+    "sha256": "5d92d35fd6148415c67c0c8782180b79b83669c894dce7a23466d74bac3063bf",
+    "split": "held-out"
+  },
+  {
+    "id": "shop-sign",
+    "group": "shop-sign",
+    "category": "negative",
+    "format": "synthetic",
+    "source": "Generated controls in acquisition benchmark preparation",
+    "path": "work/acquisition/sources/shop-sign.png",
+    "sha256": "7480538bc69d6aff2620ec7ac413f5161a816b69aaf4c0a11d4b9dc12488f2ec",
+    "split": "held-out"
+  },
+  {
+    "id": "delivery",
+    "group": "delivery",
+    "category": "negative",
+    "format": "synthetic",
+    "source": "Generated controls in acquisition benchmark preparation",
+    "path": "work/acquisition/sources/delivery.png",
+    "sha256": "56082371a2f443071702fef34d3a1066a8d4402f66179d2e4bc80ba2fe21d3f8",
+    "split": "held-out"
+  },
+  {
+    "id": "energy-ad",
+    "group": "energy-ad",
+    "category": "negative",
+    "format": "synthetic",
+    "source": "Generated controls in acquisition benchmark preparation",
+    "path": "work/acquisition/sources/energy-ad.png",
+    "sha256": "3081ba709604b4d0a187e49aa8f6d0ada64ec11c185e84b99645a059a9abd79b",
+    "split": "calibration"
+  },
+  {
+    "id": "colour-bars",
+    "group": "colour-bars",
+    "category": "negative",
+    "format": "synthetic",
+    "source": "Generated controls in acquisition benchmark preparation",
+    "path": "work/acquisition/sources/colour-bars.png",
+    "sha256": "45619d39d42481312e6c1fdd90a2c25cbd1df1d977152d4e8de89385dec358db",
+    "split": "calibration"
+  },
+  {
+    "id": "voltage-sign",
+    "group": "voltage-sign",
+    "category": "negative",
+    "format": "synthetic",
+    "source": "Generated controls in acquisition benchmark preparation",
+    "path": "work/acquisition/sources/voltage-sign.png",
+    "sha256": "4f2db9c1531974593131171f8d0425d7501a1090aed811e3049561d0a06c3509",
+    "split": "calibration"
+  },
+  {
+    "id": "empty-wall",
+    "group": "empty-wall",
+    "category": "negative",
+    "format": "synthetic",
+    "source": "Generated controls in acquisition benchmark preparation",
+    "path": "work/acquisition/sources/empty-wall.png",
+    "sha256": "319667af65be944c3e6962eb39f378f60368a2770dbead83a2794db3e0ff6d3b",
+    "split": "calibration"
+  }
+]

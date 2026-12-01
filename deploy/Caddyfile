@@ -1,0 +1,29 @@
+{
+	servers {
+		timeouts {
+			read_header 5s
+			read_body 12s
+			write 50s
+			idle 30s
+		}
+	}
+}
+
+{$SAVOU_API_HOST:api.example.invalid} {
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Cache-Control "no-store"
+	}
+
+	@public path /health /api/v1/scan /api/v1/catalogue/confirm
+	handle @public {
+		reverse_proxy 127.0.0.1:8000 {
+			transport http {
+				response_header_timeout 45s
+			}
+		}
+	}
+
+	respond 404
+}
