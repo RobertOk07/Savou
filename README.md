@@ -1,6 +1,6 @@
 # Savou
 
-I built Savou to help people in Mauritius see what an appliance will cost to run before they buy it. Scan an energy label for an electricity estimate in rupees, then add a second appliance and both prices to compare the total cost over time.
+Savou is an Oracle powered app that helps people make a more informed purchasing decision by showing them a clear long term cost of any electrical appliance and allowing them to compare these costs side by side. Scan an energy label for an electricity estimate in rupees, then add a second appliance and both prices to compare the total cost over time.
 
 ## Tech stack
 
